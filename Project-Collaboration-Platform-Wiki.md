@@ -1,5 +1,3 @@
-# Project Collaboration Platform Wiki
-
 Welcome to the Project Collaboration Platform Wiki!
 
 ## About
